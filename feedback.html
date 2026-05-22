@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="./css/feedback.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="navbar">
+                <a href="gthieu.html" class="logonav">
+                    <img src="./img/z7851386688072_7a9843e122b6ba890ef66ab6cb8d77b7-removebg-preview.png" class="logoimg">
+                    <span class="name">Hyacine</span>
+                </a>
+                <ul class="navmenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li>
+                        <a href="#" id="logout-btn">
+                            <i class='bx bx-log-out' ></i>
+                        </a>
+
+                    </li>
+                    
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+<div class="feedback-container">
+    <h2>Gửi phản hồi của bạn</h2>
+
+    <form action="http://127.0.0.1:5500/cactrang9/fbtc.html" method="get">
+        <label for="name">Họ và tên</label>
+        <input type="text" id="name" placeholder="Nhập họ tên" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Nhập email" required>
+
+        <label for="rating">Mức độ hài lòng</label>
+        <select id="satisfaction" required>
+            <option value="">-- Chọn --</option>
+            <option>Rất hài lòng</option>
+            <option>Hài lòng</option>
+            <option>Bình thường</option>
+            <option>Không hài lòng</option>
+        </select>
+
+        <label for="message">Nội dung phản hồi</label>
+        <textarea id="feedback" rows="5" placeholder="Nhập phản hồi của bạn..." required></textarea>
+
+        <button type="submit">Gửi phản hồi</button>
+    </form>
+    
+</div>
+
+<div class="feedback-list"></div>
+
+<footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <h3>Contact</h3>
+               <p>hycinecomestic@gmail.com</p>
+                <p>hycine.vn</p>
+            </div>
+            <div class="footer-content">
+                <h3>Website</h3>
+                <ul class="list">
+                    <li><a href="index.html" class="aa">Home</a></li>
+                    <li><a href="product.html" class="aa">Product</a></li>
+                    <li><a href="feedback.html" class="aa">Feedback</a></li>
+                   
+                </ul>
+            </div>
+            
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2026 Design by : Bvann </p>
+        </div>
+    </footer>
+
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...args)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="z7tnjgvAuFOWVlYVJ5D2Z";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+
+
+  
+<script src="./js/feedback.js"></script>
+
+</body>
+</html>

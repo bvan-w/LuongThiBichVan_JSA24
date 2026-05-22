@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="product-detail.css"/>
+</head>
+<body>
+
+  <section class="product-detail">
+
+    <!-- LEFT IMAGE -->
+    <div class="product-gallery">
+
+      <div class="main-image">
+        <img
+          src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        />
+      </div>
+
+      <div class="thumbnail-list">
+
+        <img
+          src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        />
+
+      </div>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="product-info">
+
+      <span class="tag">Glowora Beauty</span>
+
+      <h1>Vitamin C Glow Serum</h1>
+
+      <div class="rating">
+        ★★★★★ <span>(128 Reviews)</span>
+      </div>
+
+      <div class="price-box">
+        <h2>₹899</h2>
+        <span>₹1,199</span>
+        <p>25% OFF</p>
+      </div>
+
+      <p class="description">
+        Brighten your skin naturally with our premium Vitamin C serum.
+        Helps reduce dark spots, hydrate deeply, and create glowing,
+        healthy skin with daily use.
+      </p>
+
+      <!-- FEATURES -->
+      <div class="features">
+
+        <div class="feature">
+          <i class="fa-solid fa-leaf"></i>
+          <span>Natural Ingredients</span>
+        </div>
+
+        <div class="feature">
+          <i class="fa-solid fa-heart"></i>
+          <span>Skin Friendly</span>
+        </div>
+
+        <div class="feature">
+          <i class="fa-solid fa-shield"></i>
+          <span>Dermatologist Tested</span>
+        </div>
+
+      </div>
+
+      <!-- QUANTITY -->
+      <div class="quantity-box">
+
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="buttons">
+
+        <button class="cart-btn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          Add To Cart
+        </button>
+
+        <button class="buy-btn">
+          Buy Now
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
+
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #fff7f8;
+    padding: 60px 8%;
+    color: #333;
+}
+
+/* MAIN */
+
+.product-detail{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+/* LEFT */
+
+.product-gallery{
+    width: 100%;
+}
+
+.main-image{
+    background: #fdecef;
+    border-radius: 25px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.main-image img{
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    display: block;
+}
+
+.thumbnail-list{
+    display: flex;
+    gap: 15px;
+}
+
+.thumbnail-list img{
+    width: 100px;
+    height: 100px;
+    border-radius: 18px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.thumbnail-list img:hover{
+    border-color: #e6a7b4;
+    transform: scale(1.05);
+}
+
+/* RIGHT */
+
+.product-info .tag{
+    background: #f8dce2;
+    color: #c76a7d;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.product-info h1{
+    font-size: 52px;
+    color: #b76e79;
+    margin-bottom: 20px;
+}
+
+.rating{
+    color: #ffb347;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.rating span{
+    color: #777;
+}
+
+.price-box{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.price-box h2{
+    font-size: 42px;
+    color: #c76a7d;
+}
+
+.price-box span{
+    color: #aaa;
+    text-decoration: line-through;
+    font-size: 22px;
+}
+
+.price-box p{
+    background: #ffdce3;
+    color: #d65f7b;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.description{
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 35px;
+    font-size: 17px;
+}
+
+/* FEATURES */
+
+.features{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.feature{
+    background: white;
+    padding: 15px 20px;
+    border-radius: 18px;
+    border: 1px solid #f1d3da;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature i{
+    color: #d98a9a;
+}
+
+/* QUANTITY */
+
+.quantity-box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.quantity-box button{
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #f8dce2;
+    color: #b76e79;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quantity-box button:hover{
+    background: #efc6cf;
+}
+
+.quantity-box span{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+
+.buttons{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cart-btn,
+.buy-btn{
+    padding: 18px 35px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.cart-btn{
+    background: #f8dce2;
+    color: #b76e79;
+}
+
+.cart-btn:hover{
+    background: #efc6cf;
+}
+
+.buy-btn{
+    background: #c76a7d;
+    color: white;
+}
+
+.buy-btn:hover{
+    background: #b85a6d;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 992px){
+
+    .product-detail{
+        grid-template-columns: 1fr;
+    }
+
+    .product-info h1{
+        font-size: 42px;
+    }
+}
+
+@media(max-width: 600px){
+
+    body{
+        padding: 40px 20px;
+    }
+
+    .main-image img{
+        height: 350px;
+    }
+
+    .thumbnail-list img{
+        width: 75px;
+        height: 75px;
+    }
+
+    .product-info h1{
+        font-size: 32px;
+    }
+
+    .price-box{
+        flex-wrap: wrap;
+    }
+
+    .price-box h2{
+        font-size: 32px;
+    }
+
+    .buttons{
+        flex-direction: column;
+    }
+
+    .cart-btn,
+    .buy-btn{
+        width: 100%;
+    }
+}
+</style>
